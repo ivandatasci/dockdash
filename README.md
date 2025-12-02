@@ -1,5 +1,7 @@
 # DockDash
 
+This repository is no longer maintained.
+
 DockDash is a simple dashboard for docker containers.  Monitor the streams of 
 multiple containers simultaneously.
 
